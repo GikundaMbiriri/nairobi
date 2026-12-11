@@ -1,11 +1,4 @@
 import Image from "next/image";
-import { Bebas_Neue } from "next/font/google";
-
-const display = Bebas_Neue({
-  weight: "400",
-  subsets: ["latin"],
-  display: "swap",
-});
 
 const photoClip = "polygon(62% 0, 100% 0, 100% 100%, 51% 100%)";
 const stripeClip = "polygon(59% 0, 62.2% 0, 51.2% 100%, 48.2% 100%)";
@@ -35,7 +28,7 @@ export function ShoppingFeature() {
 
         <div className="relative z-10 flex w-full max-w-[19rem] flex-col px-5 py-7 sm:max-w-[50%] sm:px-8 sm:py-9 md:px-12 md:py-11">
           <h2
-            className={`${display.className} text-[1.85rem] leading-[0.95] tracking-[0.02em] sm:text-[2.15rem] md:text-[2.45rem]`}
+            className="font-display text-[1.85rem] leading-[0.95] tracking-[0.02em] sm:text-[2.15rem] md:text-[2.45rem]"
           >
             Festive Shopping &amp; Pop-Ups: The Nation Shopping Festival
           </h2>

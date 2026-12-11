@@ -52,7 +52,7 @@ export function ExploreLocal() {
       id="explore-local"
       className="relative bg-[#F1F2F0] px-0 pb-16 pt-6 text-black sm:pb-20 sm:pt-8"
     >
-      <h2 className="mx-[max(1rem,6vw)] text-center text-[1.55rem] font-extrabold tracking-tight sm:mx-[8vw] sm:text-[1.85rem] md:text-[2.05rem]">
+      <h2 className="font-display mx-[max(1rem,6vw)] text-center text-[1.55rem] tracking-tight sm:mx-[8vw] sm:text-[1.85rem] md:text-[2.05rem]">
         EXPLORE LIKE A LOCAL
       </h2>
 

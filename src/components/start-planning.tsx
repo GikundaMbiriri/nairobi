@@ -16,12 +16,12 @@ export function StartPlanning() {
         </div>
 
         <div className="flex flex-col justify-start bg-[#12AFB9] px-8 py-10 text-white sm:px-10 sm:py-12 lg:px-12 lg:py-14 xl:px-14">
-          <h2 className="max-w-[13ch] text-[1.65rem] font-extrabold leading-[1.05] tracking-tight sm:text-[1.9rem] md:text-[2.15rem] lg:text-[2.4rem]">
+          <h2 className="font-display max-w-[13ch] text-[1.65rem] leading-[1.05] tracking-tight sm:text-[1.9rem] md:text-[2.15rem] lg:text-[2.4rem]">
             START PLANNING YOUR TRIP TODAY
           </h2>
 
           <a
-            href="#trip-planning"
+            href="/#trip-planning"
             className="mt-10 inline-flex items-center gap-4 text-[11px] font-semibold tracking-[0.22em] sm:mt-12 sm:text-xs"
           >
             LET&apos;S GO

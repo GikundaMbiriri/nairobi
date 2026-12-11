@@ -2,19 +2,6 @@
 
 import Image from "next/image";
 import { useState } from "react";
-import { Libre_Baskerville, Roboto_Slab } from "next/font/google";
-
-const display = Roboto_Slab({
-  weight: ["700", "900"],
-  subsets: ["latin"],
-  display: "swap",
-});
-
-const body = Libre_Baskerville({
-  weight: ["400", "700"],
-  subsets: ["latin"],
-  display: "swap",
-});
 
 const events = [
   {
@@ -85,7 +72,7 @@ export function UpcomingEvents() {
 
       {/* Left: title + arrows */}
       <div className="relative z-20 flex flex-col items-center px-6 pt-10 sm:absolute sm:left-0 sm:top-[18%] sm:w-[42%] sm:pt-0 md:top-[20%]">
-        <h2 className="text-center text-[1.55rem] font-extrabold tracking-tight sm:text-[1.85rem] md:text-[2.15rem]">
+        <h2 className="font-display text-center text-[1.55rem] tracking-tight sm:text-[1.85rem] md:text-[2.15rem]">
           UPCOMING EVENTS
         </h2>
         <div className="mt-5 flex gap-3 sm:mt-6">
@@ -139,24 +126,18 @@ export function UpcomingEvents() {
           ))}
         </div>
 
-        <p
-          className={`${body.className} mt-6 text-[0.8rem] tracking-wide text-white/90 sm:mt-7 sm:text-[0.85rem]`}
-        >
+        <p className="font-pop mt-6 text-[0.8rem] tracking-wide text-white/90 sm:mt-7 sm:text-[0.85rem]">
           {event.date}
         </p>
 
-        <h3
-          className={`${display.className} mt-2 max-w-[18rem] text-[1.15rem] font-black leading-tight sm:text-[1.35rem] md:text-[1.5rem]`}
-        >
+        <h3 className="font-slab mt-2 max-w-[18rem] text-[1.15rem] font-black leading-tight sm:text-[1.35rem] md:text-[1.5rem]">
           <a href={event.href} className="hover:underline">
             {event.title}
           </a>
         </h3>
 
         <div className="relative mt-4 max-w-[18rem] sm:max-w-[19rem]">
-          <p
-            className={`${body.className} px-4 text-[0.8rem] leading-5 text-white/95 sm:text-[0.88rem] sm:leading-6`}
-          >
+          <p className="font-pop px-4 text-[0.8rem] leading-5 text-white/95 sm:text-[0.88rem] sm:leading-6">
             {event.summary}
           </p>
           <a

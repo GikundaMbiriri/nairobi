@@ -25,7 +25,7 @@ export function DiningFeature() {
 
         <div className="relative z-10 flex w-full max-w-[19rem] flex-col px-5 py-7 sm:max-w-[50%] sm:px-8 sm:py-9 md:px-12 md:py-11">
           <p className="text-[11px] font-medium tracking-[0.22em]">DINING</p>
-          <h2 className="mt-3 text-[1.45rem] font-extrabold leading-[1.05] tracking-tight sm:text-[1.7rem] md:text-[2rem]">
+          <h2 className="font-display mt-3 text-[1.45rem] leading-[1.05] tracking-tight sm:text-[1.7rem] md:text-[2rem]">
             Artcaffe introduced its &quot;Flavours of Home&quot; menu on December&nbsp;6
           </h2>
 

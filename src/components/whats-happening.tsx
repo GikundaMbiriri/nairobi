@@ -1,11 +1,4 @@
 import Image from "next/image";
-import { Roboto_Slab } from "next/font/google";
-
-const titleFont = Roboto_Slab({
-  weight: ["700"],
-  subsets: ["latin"],
-  display: "swap",
-});
 
 const stories = [
   {
@@ -52,7 +45,7 @@ export function WhatsHappening() {
       id="whats-happening"
       className="bg-[#F1F2F0] px-[max(1rem,6vw)] pb-16 pt-6 text-black sm:px-[8vw] sm:pb-20 sm:pt-8"
     >
-      <h2 className="text-center text-[1.55rem] font-extrabold tracking-tight sm:text-[1.85rem] md:text-[2.05rem]">
+      <h2 className="font-display text-center text-[1.55rem] tracking-tight sm:text-[1.85rem] md:text-[2.05rem]">
         WHAT&apos;S HAPPENING?
       </h2>
 
@@ -72,7 +65,7 @@ export function WhatsHappening() {
 
             <div className="flex flex-1 flex-col border border-black bg-[#F7F7F5] px-4 pb-0 pt-4 sm:px-5 sm:pt-5">
               <h3
-                className={`${titleFont.className} text-[1.05rem] leading-[1.2] tracking-tight sm:text-[1.15rem]`}
+                className="font-slab text-[1.05rem] font-bold leading-[1.2] tracking-tight sm:text-[1.15rem]"
               >
                 {story.title}
               </h3>

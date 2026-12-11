@@ -1,11 +1,4 @@
 import Image from "next/image";
-import { Bebas_Neue } from "next/font/google";
-
-const display = Bebas_Neue({
-  weight: "400",
-  subsets: ["latin"],
-  display: "swap",
-});
 
 const photoClip = "polygon(62% 0, 100% 0, 100% 100%, 51% 100%)";
 const stripeClip = "polygon(59% 0, 62.2% 0, 51.2% 100%, 48.2% 100%)";
@@ -35,7 +28,7 @@ export function AfconFeature() {
 
         <div className="relative z-10 flex w-full max-w-[19rem] flex-col px-5 py-8 sm:max-w-[50%] sm:px-8 sm:py-10 md:px-12 md:py-12">
           <h2
-            className={`${display.className} text-[2rem] leading-[0.92] tracking-[0.02em] sm:text-[2.35rem] md:text-[2.7rem]`}
+            className="font-display text-[2rem] leading-[0.92] tracking-[0.02em] sm:text-[2.35rem] md:text-[2.7rem]"
           >
             COUNTDOWN TO AFCON 2027 IN NAIROBI
           </h2>

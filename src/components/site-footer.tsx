@@ -1,10 +1,4 @@
-import { Bebas_Neue } from "next/font/google";
-
-const display = Bebas_Neue({
-  weight: "400",
-  subsets: ["latin"],
-  display: "swap",
-});
+import Image from "next/image";
 
 const primaryLinks = [
   { label: "PLAN YOUR VISIT", href: "#trip-planning" },
@@ -18,7 +12,7 @@ const primaryLinks = [
 ];
 
 const secondaryLinks = [
-  { label: "MEETINGS & CONVENTIONS PARTNERSHIP", href: "#plan-meeting" },
+  { label: "MEETINGS & CONVENTIONS PARTNERSHIP", href: "/partnerships" },
   { label: "WHO WE ARE", href: "#welcome" },
   { label: "EXPLORE OUR PRESS & MEDIA RESOURCES", href: "#whats-happening" },
   { label: "BORN BOLD: VISIT NAIROBI x AFCON", href: "#afcon" },
@@ -31,7 +25,14 @@ export function SiteFooter() {
     <footer className="bg-black text-white">
       <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-12 px-[max(1rem,5vw)] py-14 sm:gap-14 sm:py-16 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,0.85fr)_minmax(0,1.15fr)_minmax(0,1fr)] lg:gap-10 xl:gap-14">
         <a href="#welcome" className="inline-block self-start" aria-label="Visit Nairobi home">
-          <VisitNairobiMark />
+          <Image
+            src="/photos/logos/Nairobi Logo_White.png"
+            alt="Visit Nairobi"
+            width={280}
+            height={120}
+            className="h-auto w-[9.5rem] sm:w-[11rem]"
+            priority
+          />
         </a>
 
         <nav aria-label="Primary" className="flex flex-col gap-2.5 sm:gap-3">
@@ -85,37 +86,6 @@ export function SiteFooter() {
         </div>
       </div>
     </footer>
-  );
-}
-
-function VisitNairobiMark() {
-  return (
-    <div className="leading-none text-white">
-      <p className="text-[11px] font-medium italic tracking-[0.32em] sm:text-xs">VISIT</p>
-      <p
-        className={`${display.className} mt-1.5 flex items-end text-[2.75rem] tracking-[0.01em] sm:text-[3.25rem]`}
-      >
-        <span>NAIR</span>
-        <span className="relative inline-flex w-[0.7em] justify-center" aria-hidden>
-          <PinMark />
-        </span>
-        <span>BI</span>
-        <span className="sr-only">O</span>
-      </p>
-    </div>
-  );
-}
-
-function PinMark() {
-  return (
-    <svg
-      viewBox="0 0 40 56"
-      className="mb-[0.08em] h-[0.92em] w-auto"
-      fill="currentColor"
-      aria-hidden
-    >
-      <path d="M20 0C9.5 0 1 8.4 1 18.8c0 12.6 15.2 33.4 17.8 36.6a1.4 1.4 0 0 0 2.4 0C23.8 52.2 39 31.4 39 18.8 39 8.4 30.5 0 20 0Zm0 27.2a8.4 8.4 0 1 1 0-16.8 8.4 8.4 0 0 1 0 16.8Z" />
-    </svg>
   );
 }
 

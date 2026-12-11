@@ -1,11 +1,4 @@
 import Image from "next/image";
-import { Libre_Baskerville } from "next/font/google";
-
-const display = Libre_Baskerville({
-  weight: ["400", "700"],
-  subsets: ["latin"],
-  display: "swap",
-});
 
 const photoClip = "polygon(62% 0, 100% 0, 100% 100%, 51% 100%)";
 const stripeClip = "polygon(59% 0, 62.2% 0, 51.2% 100%, 48.2% 100%)";
@@ -36,7 +29,7 @@ export function NightlifeFeature() {
         <div className="relative z-10 flex w-full max-w-[19rem] flex-col px-5 py-7 sm:max-w-[48%] sm:px-8 sm:py-9 md:px-12 md:py-11">
           <p className="text-[11px] font-medium tracking-[0.22em]">NIGHTLIFE</p>
           <h2
-            className={`${display.className} mt-3 text-[1.55rem] font-bold leading-[1.08] sm:text-[1.85rem] md:text-[2.15rem]`}
+            className="font-pop mt-3 text-[1.55rem] font-bold leading-[1.08] sm:text-[1.85rem] md:text-[2.15rem]"
           >
             Things To Do in Kanairo This Weekend
           </h2>

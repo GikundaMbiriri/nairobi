@@ -1,11 +1,4 @@
 import Image from "next/image";
-import { Bebas_Neue } from "next/font/google";
-
-const labelFont = Bebas_Neue({
-  weight: "400",
-  subsets: ["latin"],
-  display: "swap",
-});
 
 type Category = {
   href: string;
@@ -99,7 +92,7 @@ export function CategoryMosaic() {
               className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/65 via-black/20 to-transparent"
             />
             <span
-              className={`${labelFont.className} absolute bottom-3 left-3 z-10 max-w-[90%] text-left text-[1.4rem] leading-none tracking-[0.04em] text-white sm:bottom-4 sm:left-4 sm:text-[1.7rem] md:text-[1.95rem]`}
+              className="font-display absolute bottom-3 left-3 z-10 max-w-[90%] text-left text-[1.4rem] leading-none tracking-[0.04em] text-white sm:bottom-4 sm:left-4 sm:text-[1.7rem] md:text-[1.95rem]"
             >
               {cat.label.toUpperCase()}
             </span>

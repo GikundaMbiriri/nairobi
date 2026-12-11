@@ -1,11 +1,4 @@
 import Image from "next/image";
-import { Bebas_Neue } from "next/font/google";
-
-const display = Bebas_Neue({
-  weight: "400",
-  subsets: ["latin"],
-  display: "swap",
-});
 
 const photoClip = "polygon(62% 0, 100% 0, 100% 100%, 51% 100%)";
 const navyStripe = "polygon(55.5% 0, 60% 0, 49% 100%, 44.5% 100%)";
@@ -42,7 +35,7 @@ export function MovesWithYou() {
 
         <div className="relative z-10 flex w-full max-w-[19rem] flex-col px-5 py-8 sm:max-w-[50%] sm:px-8 sm:py-10 md:px-12 md:py-12">
           <h2
-            className={`${display.className} text-[1.85rem] leading-[0.95] tracking-[0.02em] sm:text-[2.2rem] md:text-[2.55rem]`}
+            className="font-display text-[1.85rem] leading-[0.95] tracking-[0.02em] sm:text-[2.2rem] md:text-[2.55rem]"
           >
             Nairobi Moves With You: A City That Welcomes Every Traveler
           </h2>

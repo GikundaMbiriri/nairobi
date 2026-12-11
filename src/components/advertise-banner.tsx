@@ -8,7 +8,7 @@ export function AdvertiseBanner() {
         href="#advertise"
         className="flex w-full max-w-[52rem] items-center justify-center rounded-md bg-[#F7E590] px-6 py-8 text-center transition hover:brightness-[0.98] sm:rounded-lg sm:px-10 sm:py-10 md:py-11"
       >
-        <span className="text-[1.05rem] font-extrabold tracking-[0.06em] text-[#0B1E4A] sm:text-[1.25rem] md:text-[1.4rem]">
+        <span className="font-display text-[1.05rem] tracking-[0.06em] text-[#0B1E4A] sm:text-[1.25rem] md:text-[1.4rem]">
           ADVERTISE HERE
         </span>
       </a>

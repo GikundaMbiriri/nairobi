@@ -1,14 +1,5 @@
 import Image from "next/image";
-import { Bebas_Neue } from "next/font/google";
-
-const display = Bebas_Neue({
-  weight: "400",
-  subsets: ["latin"],
-  display: "swap",
-});
-
-const iconButton =
-  "grid h-10 w-10 place-items-center text-white transition-opacity hover:opacity-80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-white sm:h-12 sm:w-12";
+import { HeroUtilityBar } from "@/components/hero-utility-bar";
 
 export function VisitHero() {
   return (
@@ -23,39 +14,38 @@ export function VisitHero() {
           className="object-cover object-[center_38%]"
         />
 
-        <header className="absolute inset-x-0 top-0 z-10 flex items-center justify-between">
-          <a
-            href="#welcome"
-            className="pl-4 text-[10px] font-medium tracking-[0.22em] text-white sm:pl-8 sm:text-[11px]"
-          >
-            PLAN YOUR TRIP
-          </a>
-          <div className="flex">
-            <button type="button" className={`${iconButton} bg-black`} aria-label="Watch video">
-              <PlayIcon />
-            </button>
-            <button type="button" className={`${iconButton} bg-[#2AD4E8]`} aria-label="Weather">
-              <CloudIcon />
-            </button>
-            <button type="button" className={`${iconButton} bg-black`} aria-label="Trip guide">
-              <GuideIcon />
-            </button>
-            <button type="button" className={`${iconButton} bg-[#071428]`} aria-label="Search">
-              <SearchIcon />
-            </button>
-            <button type="button" className={`${iconButton} bg-[#E23A32]`} aria-label="Open menu">
-              <MenuIcon />
-            </button>
+        <header className="absolute inset-x-0 top-0 z-10 flex items-center justify-between gap-3">
+          <div className="flex items-center gap-3 pl-3 sm:gap-4 sm:pl-5 md:pl-6">
+            <a href="#welcome" className="shrink-0" aria-label="Nairobi City County">
+              <Image
+                src="/photos/logos/Nairobi City County Logo.png"
+                alt="Nairobi City County"
+                width={323}
+                height={383}
+                priority
+                className="h-11 w-auto sm:h-14 md:h-[3.75rem]"
+              />
+            </a>
+            <a
+              href="#trip-planning"
+              className="text-[10px] font-medium tracking-[0.22em] text-white sm:text-[11px]"
+            >
+              PLAN YOUR TRIP
+            </a>
           </div>
+          <HeroUtilityBar />
         </header>
 
-        <div className="absolute inset-0 z-10 flex items-center justify-center px-4 pointer-events-none">
-          <div className={`${display.className} text-center text-white leading-none`}>
-            <p className="text-[clamp(2.35rem,4.8vw,4.35rem)] tracking-[0.12em]">VISIT</p>
-            <h1 className="-mt-1 text-[clamp(4.75rem,13.2vw,10.75rem)] tracking-[0.015em] sm:-mt-2">
-              NAIROBI
-            </h1>
-          </div>
+        <div className="pointer-events-none absolute inset-0 z-10 flex items-center justify-center px-4">
+          <h1 className="sr-only">Visit Nairobi</h1>
+          <Image
+            src="/photos/logos/Nairobi Logo_White.png"
+            alt=""
+            width={1698}
+            height={570}
+            priority
+            className="h-auto w-[min(88vw,42rem)] drop-shadow-[0_2px_18px_rgba(0,0,0,0.35)]"
+          />
         </div>
 
         <a
@@ -82,7 +72,7 @@ export function VisitHero() {
 
         <div className="relative mx-auto max-w-[1200px] px-6 py-16 sm:px-10 sm:py-20 lg:py-24">
           <div className="max-w-[34rem] lg:ml-[12%]">
-            <h2 className="text-[clamp(2.05rem,4.2vw,3.25rem)] font-bold leading-[0.92] tracking-tight">
+            <h2 className="font-display text-[clamp(2.05rem,4.2vw,3.25rem)] leading-[0.92] tracking-tight">
               WELCOME TO
               <br />
               NAIROBI
@@ -113,69 +103,6 @@ export function VisitHero() {
         </div>
       </div>
     </section>
-  );
-}
-
-function PlayIcon() {
-  return (
-    <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="currentColor" aria-hidden>
-      <path d="M8.2 5.4v13.2L19 12 8.2 5.4z" />
-    </svg>
-  );
-}
-
-function CloudIcon() {
-  return (
-    <svg viewBox="0 0 24 24" className="h-5 w-5" fill="currentColor" aria-hidden>
-      <path d="M7.2 18.2h9.7a3.7 3.7 0 0 0 .5-7.4 5.2 5.2 0 0 0-10-1.6 3.4 3.4 0 0 0-.2 9z" />
-    </svg>
-  );
-}
-
-function GuideIcon() {
-  return (
-    <svg
-      viewBox="0 0 24 24"
-      className="h-5 w-5"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="1.7"
-      aria-hidden
-    >
-      <rect x="6" y="3.5" width="12" height="17" rx="1.4" />
-      <path d="M9 8.2h6M9 12h6M9 15.8h4" strokeLinecap="round" />
-    </svg>
-  );
-}
-
-function SearchIcon() {
-  return (
-    <svg
-      viewBox="0 0 24 24"
-      className="h-[18px] w-[18px]"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      aria-hidden
-    >
-      <circle cx="10.5" cy="10.5" r="5.5" />
-      <path d="M15 15.2 19.2 19.4" strokeLinecap="round" />
-    </svg>
-  );
-}
-
-function MenuIcon() {
-  return (
-    <svg
-      viewBox="0 0 24 24"
-      className="h-5 w-5"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      aria-hidden
-    >
-      <path d="M5 7h14M5 12h14M5 17h14" strokeLinecap="round" />
-    </svg>
   );
 }
 

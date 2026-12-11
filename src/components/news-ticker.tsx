@@ -34,7 +34,7 @@ export function NewsTicker() {
 
   return (
     <section className="relative z-20 bg-[#D9ED43] text-black shadow-[0_5px_12px_rgba(0,0,0,0.38)]">
-      <h2 className="px-4 pt-5 text-center text-[1.65rem] font-extrabold leading-none tracking-tight sm:pt-6 sm:text-[2rem]">
+      <h2 className="font-display px-4 pt-5 text-center text-[1.65rem] leading-none tracking-tight sm:pt-6 sm:text-[2rem]">
         IN THE NEWS
       </h2>
 

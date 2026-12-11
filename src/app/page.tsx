@@ -21,7 +21,7 @@ import { WhatsHappening } from "@/components/whats-happening";
 
 export default function Home() {
   return (
-    <main className="flex flex-1 flex-col bg-[#0B1E4A] font-sans">
+    <main className="flex flex-1 flex-col bg-[#0B1E4A]">
       <VisitHero />
       <NewsTicker />
       <DiningFeature />

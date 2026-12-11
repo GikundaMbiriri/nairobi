@@ -1,11 +1,4 @@
 import Image from "next/image";
-import { Libre_Baskerville } from "next/font/google";
-
-const display = Libre_Baskerville({
-  weight: ["400", "700"],
-  subsets: ["latin"],
-  display: "swap",
-});
 
 export function WeekendGuide() {
   return (
@@ -29,7 +22,7 @@ export function WeekendGuide() {
       <div className="relative z-10 flex min-h-[min(72vw,34rem)] items-end px-[max(1.25rem,8vw)] pb-10 pt-24 sm:min-h-[28rem] sm:pb-12 md:min-h-[32rem] md:pb-14">
         <div className="max-w-[22rem] sm:max-w-[26rem] md:max-w-[28rem]">
           <h2
-            className={`${display.className} text-[1.85rem] leading-[1.05] sm:text-[2.35rem] md:text-[2.7rem]`}
+            className="font-pop text-[1.85rem] leading-[1.05] sm:text-[2.35rem] md:text-[2.7rem]"
           >
             <span className="text-[1.15em]">10</span> Things To Do in Nairobi
             This Weekend

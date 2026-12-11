@@ -26,7 +26,7 @@ export function MetroDestinations() {
       id="destinations"
       className="bg-[#F1F2F0] px-[max(1rem,6vw)] pb-16 pt-12 text-black sm:px-[8vw] sm:pb-20 sm:pt-14"
     >
-      <h2 className="text-center text-[1.35rem] font-extrabold tracking-tight sm:text-[1.65rem] md:text-[1.9rem]">
+      <h2 className="font-display text-center text-[1.35rem] tracking-tight sm:text-[1.65rem] md:text-[1.9rem]">
         EXPLORE NAIROBI METRO AREA DESTINATIONS
       </h2>
 
