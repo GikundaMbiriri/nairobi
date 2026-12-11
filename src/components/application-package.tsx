@@ -54,7 +54,9 @@ export function ApplicationPackage() {
             <li key={item.title} className="text-[14px] leading-[1.55] sm:text-[15px] sm:leading-[1.6]">
               <span
                 className={`font-bold ${
-                  item.highlight ? "text-[#E23A32]" : "text-black"
+                  "highlight" in item && item.highlight
+                    ? "text-[#E23A32]"
+                    : "text-black"
                 }`}
               >
                 {item.title}
