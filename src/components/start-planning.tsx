@@ -2,31 +2,31 @@ import Image from "next/image";
 
 export function StartPlanning() {
   return (
-    <section id="start-planning" className="bg-[#F1F2F0]">
-      <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1.7fr)_minmax(0,1fr)]">
-        <div className="relative min-h-[240px] overflow-hidden bg-[#1a2438] sm:min-h-[300px] lg:min-h-[340px]">
-          <Image
-            src="/photos/image_cd3dd8fb.jpg"
-            alt="Three friends taking a selfie on a rooftop above the Nairobi skyline"
-            fill
-            sizes="(max-width: 1024px) 100vw, 65vw"
-            quality={90}
-            className="object-cover object-[center_42%]"
-          />
-        </div>
+    <section id="start-planning" className="relative overflow-hidden bg-[#1a2438]">
+      <div className="relative min-h-[260px] w-full sm:min-h-[320px] md:min-h-[360px] lg:min-h-[400px]">
+        <Image
+          src="/photos/image_cd3dd8fb.jpg"
+          alt="Friends taking a selfie above the Nairobi skyline"
+          fill
+          sizes="100vw"
+          quality={90}
+          className="object-cover object-[center_40%]"
+        />
 
-        <div className="flex flex-col justify-start bg-[#12AFB9] px-8 py-10 text-white sm:px-10 sm:py-12 lg:px-12 lg:py-14 xl:px-14">
-          <h2 className="font-display max-w-[13ch] text-[1.65rem] leading-[1.05] tracking-tight sm:text-[1.9rem] md:text-[2.15rem] lg:text-[2.4rem]">
-            START PLANNING YOUR TRIP TODAY
-          </h2>
+        <div className="absolute inset-x-0 top-0 flex justify-end px-[max(1rem,4vw)] pt-[max(1rem,3.5vw)] sm:px-[max(1.25rem,5vw)] sm:pt-[max(1.25rem,3.25vw)]">
+          <div className="w-[min(100%,20rem)] bg-[#12AFB9] px-7 py-8 text-center text-white sm:w-[min(42%,22rem)] sm:px-8 sm:py-9 md:w-[min(38%,24rem)] md:px-9 md:py-10 lg:w-[min(34%,26rem)]">
+            <h2 className="font-display mx-auto max-w-[14ch] text-[clamp(1.35rem,2.8vw,2.15rem)] leading-[1.05] tracking-[0.02em]">
+              START PLANNING YOUR TRIP TODAY
+            </h2>
 
-          <a
-            href="/#trip-planning"
-            className="mt-10 inline-flex items-center gap-4 text-[11px] font-semibold tracking-[0.22em] sm:mt-12 sm:text-xs"
-          >
-            LET&apos;S GO
-            <ArrowRule />
-          </a>
+            <a
+              href="/#trip-planning"
+              className="mt-7 inline-flex items-center justify-center gap-3 text-[11px] font-semibold tracking-[0.2em] transition hover:opacity-90 sm:mt-8 sm:gap-4 sm:text-xs"
+            >
+              LET&apos;S GO
+              <ArrowRule />
+            </a>
+          </div>
         </div>
       </div>
     </section>
@@ -35,9 +35,18 @@ export function StartPlanning() {
 
 function ArrowRule() {
   return (
-    <svg viewBox="0 0 120 12" className="h-3 w-20 sm:w-28" fill="none" aria-hidden>
+    <svg
+      viewBox="0 0 120 12"
+      className="h-2.5 w-16 sm:h-3 sm:w-24"
+      fill="none"
+      aria-hidden
+    >
       <path d="M0 6h108" stroke="currentColor" strokeWidth="1.25" />
-      <path d="M102 1.4 114 6 102 10.6" stroke="currentColor" strokeWidth="1.25" />
+      <path
+        d="M102 1.4 114 6 102 10.6"
+        stroke="currentColor"
+        strokeWidth="1.25"
+      />
     </svg>
   );
 }

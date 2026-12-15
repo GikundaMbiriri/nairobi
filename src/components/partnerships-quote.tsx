@@ -19,12 +19,11 @@ export function PartnershipsQuote() {
         <div className="relative z-10 flex flex-1 flex-col justify-center pb-8 sm:max-w-[58%] sm:pb-16 md:pb-20">
           <div className="flex gap-3 sm:gap-4">
             <span
-              className="mt-1 flex h-[5.5rem] shrink-0 items-end gap-[3px] sm:h-[6.5rem]"
+              className="mt-1 flex h-[5.5rem] shrink-0 gap-[3px] sm:h-[6.5rem]"
               aria-hidden
             >
-              <span className="h-full w-px bg-black" />
-              <span className="h-[78%] w-px bg-black" />
-              <span className="h-[56%] w-px bg-black" />
+              <span className="w-px self-stretch bg-black" />
+              <span className="w-px self-stretch bg-black" />
             </span>
 
             <div className="min-w-0">
@@ -44,13 +43,13 @@ export function PartnershipsQuote() {
 
         <div className="relative z-20 flex flex-1 items-end justify-center sm:justify-end">
           <Image
-            src="/photos/sakaja-cutout.png"
+            src="/photos/Sakaja.png"
             alt="Johnson Sakaja, Governor of Nairobi City County"
-            width={1200}
-            height={1200}
-            quality={90}
+            width={900}
+            height={1100}
+            quality={95}
             priority
-            className="h-auto w-[min(82vw,22rem)] max-w-none translate-y-[4%] object-contain object-bottom drop-shadow-[0_18px_28px_rgba(0,0,0,0.22)] sm:w-[min(48vw,27rem)] md:w-[min(42vw,30rem)]"
+            className="h-auto w-[min(78vw,20rem)] max-w-none object-contain object-bottom sm:w-[min(44vw,24rem)] md:w-[min(38vw,26rem)]"
           />
         </div>
       </div>
